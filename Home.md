@@ -6,12 +6,12 @@ Created for [VGAD's "Shut Up and Make a Game" Game Jam](https://vgadclub.wordpre
 **RPG**
 
 ## Authors
-* Stephen Arychuk (Physics)
-* Sam Bennett (Sound)
-* Terence Leung (Physics)
-* Lynn Liu (Art)
-* Kent Rasmussen (Kinect)
-* Vinci Zhao (Art)
+* Stephen Arychuk sarychuk@ualberta.ca (Physics)
+* Sam Bennett  (Sound)
+* Terence Leung  (Physics)
+* Lynn Liu  (Art)
+* Kent Rasmussen  (Kinect)
+* Vinci Zhao  (Art)
 
 ## How to run robot_party_game
 * Click Start
